@@ -38,41 +38,40 @@ Efrat is a postdoc in the Microbiome Function and Diversity group interested in 
 %}
 
 {% capture text %}
-Luis is a PhD student at the Wellcome Sanger Institute, currently performing his PhD project at the Microbiome Function and Diversity group at the University of Cambridge. Luis was trained as a biologist at Universidad Peruana Cayetano Heredia before receiving graduate training in genomics at Sanger. During his MPhil at the Lawley group, he constructed the most extensive Bifidobacterium breve collection to date to understand its phylogenetic diversity and relationship with its host. In his PhD, he is researching the composition, diversity, and functionality of the respiratory microbiome and how they play a role in the host’s health status. Luis is interested in building resources for developing better treatments to tackle public health problems.
+Lucas is a PhD student in the Microbiome Function and Diversity group at the University of Cambridge. He completed his Bachelor’s degree in Biological Sciences at Queen’s University Belfast, during which he undertook research internships at Mahidol University, ALMAC, AZTI, and the University of Ottawa. These placements spanned microbiology, human disease, and microbiome research, which alongside his final-year project on the human oral microbiome and metabolome, inspired his focus on human microbiome dynamics. Combining wet and dry-lab approaches, Lucas’s PhD research aims to retrace the evolution of the human gut microbiome and identify host-specific genomic signatures of adaptation, contributing to a better understanding of how bacteria colonise humans to ultimately benefit health.
 {% endcapture %}
 
 {%
   include feature.html
-  image="images/lgonzalez.jpg"
+  image="images/lucas.jpeg"
   link="team"
-  title="Luis Gonzalez (PhD student)"
+  title="Lucas Morgan (PhD student)"
   text=text
 %}
 
 {% capture text %}
-Miguel is an MPhil student in Biotechnology at the University of Cambridge, working in the Microbiome Function and Diversity lab. His research focuses on applying machine learning approaches to uncover the clinical relevance of human gut viruses. Prior to this, he completed a Bachelor's degree in Bioengineering at the Université Libre de Bruxelles. During his undergraduate studies, Miguel led a research project in the Crop Production and Biostimulation Laboratory working on traits associated with nitrogen use efficiency in A. thaliana. To transition into biomedical research, he also completed a research internship in the Maier Group at the University of Basel, where he contributed to the study of mTOR 1 substrate interactions using protein interaction assays and Cryo-EM. With his interdisciplinary background, Miguel is motivated to use advanced technologies with complex biological data to develop treatments for underresearched diseases.
+Dina graduated from Brown University with an Sc.B. in Applied Mathematics-Biology and is currently pursuing an MPhil in Biotechnology at the University of Cambridge. Her research interests lie at the intersection of biomaterials, immunoengineering, and clinical translation, with a focus on how engineered therapies can be designed to reach patients. In the Artzi Lab at Harvard-MIT, the Broad Institute, she worked for several years on immune-modulating biomaterials and drug delivery systems, specifically focusing on creating a hydrogel chemo-immunotherapy system for glioblastoma treatment. At Brown, she researched wearable technologies for remote patient monitoring in Dr. Joseph Crisco's Bioengineering Lab at the Warren Alpert Medical School. Dina hopes to pursue a career as a physician-scientist developing personalized therapies that bridge the gap from bench to bedside.
 {% endcapture %}
 
 {%
   include feature.html
-  image="images/mchantelot.jpg"
+  image="images/dina.jpg"
   link="team"
-  title="Miguel Chantelot (MPhil student)"
+  title="Dina Kaplan (MPhil student)"
   text=text
 %}
-
 
 {% capture text %}
-Qi is a visiting postdoc in the Microbiome Function and Diversity group interested in the discovery of novel probiotics and antimicrobials in the human gut microbiome. She finished her PhD in 2016 at the University of Chinese Academy Sciences and was a postdoc until 2020 when she began her appointment as an Associate Professor at the Chongqing Medical University. Her current research interests centre around the study of host-microbe interactions in the lung/gut microbiome, the molecular mechanisms of bacterial infection and development of novel antimicrobial agents.
+Eugénie is an MPhil student in Biotechnology at the University of Cambridge, conducting her research project in the Microbiome Function and Diversity group. Her research focuses on benchmarking DNA foundation models against classical machine learning approaches on microbiome data. Prior to Cambridge, she graduated from École Polytechnique in France. She also completed a research internship at the University of Tokyo, where she integrated CRISPR technology into liver-on-a-chip models to study hepatic steatosis. Combining her engineering and wet lab background, Eugénie is keen to transition into computational biology, with a particular interest in using AI foundation models for genomic discovery.
 {% endcapture %}
 
 {%
   include feature.html
-  image="images/qiyin.jpeg"
+  image="images/eugenie.png"
   link="team"
-  title="Qi Yin (Postdoc)"
+  title="Eugénie Roullier (MPhil student)"
   text=text
-%}
+%} 
 
 {% capture text %}
 Bhim is a visiting postdoc in the Microbiome Function and Diversity Group, where he investigates how gut fungi may influence the gut–brain axis and, in turn, brain function and health. He is also a Research Associate in the Pedicord Lab at the University of Cambridge. Bhim completed his PhD in 2024 at the Koide Lab, National Institute of Genetics, Japan, where he investigated how the gut microbiome may have contributed to the process of animal domestication. Alongside his doctoral research, he was involved in several collaborative studies in phylogenomics. Prior to his PhD, Bhim worked as a Research Fellow for three years at the CSIR–Centre for Cellular and Molecular Biology, India, contributing to multiple large-scale ‘omics studies. He earned his Master’s degree from Tezpur University, India, where his research focused on characterizing hydrocarbon-degrading Pseudomonas aeruginosa. More about Bhim and his work can be found here: bhimbbiswa.github.io.
@@ -87,7 +86,46 @@ Bhim is a visiting postdoc in the Microbiome Function and Diversity Group, where
 %}
 
 {% capture text %}
-Augustė is an MPhil student in Genomic Medicine at the University of Cambridge conducting her research project in the Microbiome Function and Diversity group. She previously completed a BSc in Biochemistry at Imperial College London, where she developed an interest in genomics and host-microbiome interactions. Her current project combines bioinformatics and population genomics to investigate the diversity and prevalence of an uncultured bacterial genus from the human gut microbiome. Augustė is interested in contributing to a better understanding of how human and microbial genomics can be leveraged to improve human health.
+Luis is a PhD student at the Wellcome Sanger Institute, currently performing his PhD project at the Microbiome Function and Diversity group at the University of Cambridge. Luis was trained as a biologist at Universidad Peruana Cayetano Heredia before receiving graduate training in genomics at Sanger. During his MPhil at the Lawley group, he constructed the most extensive Bifidobacterium breve collection to date to understand its phylogenetic diversity and relationship with its host. In his PhD, he is researching the composition, diversity, and functionality of the respiratory microbiome and how they play a role in the host’s health status. Luis is interested in building resources for developing better treatments to tackle public health problems.
+{% endcapture %}
+
+{%
+  include feature.html
+  image="images/lgonzalez.jpg"
+  link="team"
+  title="Luis Gonzalez (PhD student)"
+  text=text
+%}
+
+{% capture text %}
+Qi is a visiting postdoc in the Microbiome Function and Diversity group interested in the discovery of novel probiotics and antimicrobials in the human gut microbiome. She finished her PhD in 2016 at the University of Chinese Academy Sciences and was a postdoc until 2020 when she began her appointment as an Associate Professor at the Chongqing Medical University. Her current research interests centre around the study of host-microbe interactions in the lung/gut microbiome, the molecular mechanisms of bacterial infection and development of novel antimicrobial agents.
+{% endcapture %}
+
+{%
+  include feature.html
+  image="images/qiyin.jpeg"
+  link="team"
+  title="Qi Yin (Visiting Scholar)"
+  text=text
+%}
+
+# Alumni
+
+{% capture text %}
+Miguel was an MPhil student in Biotechnology at the University of Cambridge, working in the Microbiome Function and Diversity lab. His research focuses on applying machine learning approaches to uncover the clinical relevance of human gut viruses. Prior to this, he completed a Bachelor's degree in Bioengineering at the Université Libre de Bruxelles. During his undergraduate studies, Miguel led a research project in the Crop Production and Biostimulation Laboratory working on traits associated with nitrogen use efficiency in A. thaliana. To transition into biomedical research, he also completed a research internship in the Maier Group at the University of Basel, where he contributed to the study of mTOR 1 substrate interactions using protein interaction assays and Cryo-EM. With his interdisciplinary background, Miguel is motivated to use advanced technologies with complex biological data to develop treatments for underresearched diseases.
+{% endcapture %}
+
+{%
+  include feature.html
+  image="images/mchantelot.jpg"
+  link="team"
+  title="Miguel Chantelot (MPhil student)"
+  text=text
+%}
+
+
+{% capture text %}
+Augustė was an MPhil student in Genomic Medicine at the University of Cambridge conducting her research project in the Microbiome Function and Diversity group. She previously completed a BSc in Biochemistry at Imperial College London, where she developed an interest in genomics and host-microbiome interactions. Her current project combines bioinformatics and population genomics to investigate the diversity and prevalence of an uncultured bacterial genus from the human gut microbiome. Augustė is interested in contributing to a better understanding of how human and microbial genomics can be leveraged to improve human health.
 {% endcapture %}
 
 {%
@@ -97,8 +135,6 @@ Augustė is an MPhil student in Genomic Medicine at the University of Cambridge 
   title="Agnė Augustė Vėgėlytė (MPhil student)"
   text=text
 %}
-
-# Alumni
 
 {% capture text %}
 Rahul is a member of the Royal Society of Biology and was a visiting PhD student in the Microbiome Function and Diversity group. He worked with brain transcriptomics data to identify the shared biological pathways in neurodegeneration at the centre for misfolding diseases in his PhD at Cambridge. He is interested to understand the role of gut microbiome evolution in neurodegeneration and its impact on disease onset and progression. His project was focused on using metagenomic data from a diverse group of neurodegenerative diseases to understand the links between strain level microbial abundance in human gut and how their functional pathways interact with the brain altering the transcriptomic landscape.
